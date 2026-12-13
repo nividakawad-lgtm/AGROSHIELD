@@ -793,4 +793,4 @@ if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initAdvisory);
 } else {
     initAdvisory();
-      }
+}
