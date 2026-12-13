@@ -1,645 +1,1148 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#123c2b">
-  <meta name="description" content="AGROSHIELD - Smart Pesticide Advisory and Organic Farming Awareness System">
-  <title>AGROSHIELD | Smart Farming Advisory</title>  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">  <link rel="stylesheet" href="style.css">
-</head><body><div class="app-shell">  <aside class="sidebar" id="sidebar"><a class="brand" href="#" data-page="dashboard">
-  <span class="brand-mark">A</span>
-  <span>
-    <strong>AGROSHIELD</strong>
-    <small>SMART FARMING</small>
-  </span>
-</a>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123c2b">
+    <meta name="description" content="AGROSHIELD - Smart Pesticide Advisory and Organic Farming Awareness System">
 
-<div class="sidebar-label">WORKSPACE</div>
+    <title>AGROSHIELD | Smart Farming Advisory</title>
 
-<nav class="main-nav">
-  <button class="nav-item active" data-page="dashboard">▦ Dashboard</button>
-  <button class="nav-item" data-page="soil">◉ Soil Analysis</button>
-  <button class="nav-item" data-page="crops">♧ Crop Library</button>
-  <button class="nav-item" data-page="disease">⌕ Disease Detection</button>
-  <button class="nav-item" data-page="pesticide">✳ Pesticide Advisory</button>
-  <button class="nav-item" data-page="organic">❀ Organic Alternatives</button>
-  <button class="nav-item" data-page="ipm">⟡ IPM Guidance</button>
-  <button class="nav-item" data-page="weather">☼ Weather Advisory</button>
-</nav>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<div class="sidebar-label second-label">LEARNING & MANAGEMENT</div>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<nav class="main-nav">
-  <button class="nav-item" data-page="academy">▤ Farming Academy</button>
-  <button class="nav-item" data-page="calendar">▦ Crop Calendar</button>
-  <button class="nav-item" data-page="tracker">◷ Organic Tracker</button>
-  <button class="nav-item" data-page="reports">▧ Reports & History</button>
-  <button class="nav-item" data-page="admin">⚙ Admin Centre</button>
-</nav>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-<div class="sidebar-bottom">
-  <div class="help-card">
-    <div class="help-icon">?</div>
-    <strong>Need farming help?</strong>
-    <p>Explore practical guides and safe farming practices.</p>
-    <button data-page="academy" class="help-link">Visit knowledge centre →</button>
-  </div>
-  <div class="sidebar-foot">AGROSHIELD • Prototype v1.0</div>
-</div>
+<body>
 
-  </aside>  <main class="main-area"><header class="topbar">
-  <button class="mobile-menu" id="menuToggle">☰</button>
-  <div class="breadcrumb">
-    <span>Workspace</span>
-    <b>/</b>
-    <strong id="breadcrumbTitle">Dashboard</strong>
-  </div>
+<div class="app-shell">
 
-  <div class="top-actions">
-    <button class="icon-button" id="notificationButton">♧</button>
-    <div class="profile">
-      <div class="avatar">F</div>
-      <div class="profile-copy">
-        <strong id="profileName">Farmer</strong>
-        <small>Farm account</small>
-      </div>
+<aside class="sidebar" id="sidebar">
+
+    <a class="brand" href="#" data-page="dashboard">
+        <span class="brand-mark">A</span>
+        <span>
+            <strong>AGROSHIELD</strong>
+            <small>SMART FARMING</small>
+        </span>
+    </a>
+
+    <div class="sidebar-label">WORKSPACE</div>
+
+    <nav class="main-nav">
+        <button class="nav-item active" data-page="dashboard">▦ Dashboard</button>
+        <button class="nav-item" data-page="soil">◉ Soil Analysis</button>
+        <button class="nav-item" data-page="crops">♧ Crop Library</button>
+        <button class="nav-item" data-page="disease">⌕ Disease Detection</button>
+        <button class="nav-item" data-page="pesticide">✳ Pesticide Advisory</button>
+        <button class="nav-item" data-page="organic">❀ Organic Alternatives</button>
+        <button class="nav-item" data-page="ipm">⟡ IPM Guidance</button>
+        <button class="nav-item" data-page="weather">☼ Weather Advisory</button>
+    </nav>
+
+    <div class="sidebar-label second-label">LEARNING & MANAGEMENT</div>
+
+    <nav class="main-nav">
+        <button class="nav-item" data-page="academy">▤ Farming Academy</button>
+        <button class="nav-item" data-page="calendar">▦ Crop Calendar</button>
+        <button class="nav-item" data-page="tracker">◷ Organic Tracker</button>
+        <button class="nav-item" data-page="reports">▧ Reports & History</button>
+        <button class="nav-item" data-page="admin">⚙ Admin Centre</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <div class="help-card">
+            <div class="help-icon">?</div>
+            <strong>Need farming help?</strong>
+            <p>Explore practical guides and safe farming practices.</p>
+            <button data-page="academy" class="help-link">
+                Visit knowledge centre →
+            </button>
+        </div>
+
+        <div class="sidebar-foot">AGROSHIELD • Prototype v1.1</div>
     </div>
-  </div>
+
+</aside>
+
+<main class="main-area">
+
+<header class="topbar">
+
+    <button class="mobile-menu" id="menuToggle">☰</button>
+
+    <div class="breadcrumb">
+        <span>Workspace</span>
+        <b>/</b>
+        <strong id="breadcrumbTitle">Dashboard</strong>
+    </div>
+
+    <div class="top-actions">
+        <button class="icon-button" id="notificationButton">♧</button>
+
+        <div class="profile">
+            <div class="avatar">F</div>
+            <div class="profile-copy">
+                <strong id="profileName">Farmer</strong>
+                <small>Farm account</small>
+            </div>
+        </div>
+    </div>
+
 </header>
 
 <!-- DASHBOARD -->
 
 <section class="page active-page" id="page-dashboard">
 
-  <div class="welcome-row">
-    <div>
-      <div class="eyebrow">YOUR AGRICULTURE COMPANION</div>
-      <h1>Good day, <span id="welcomeName">Farmer</span> ✳</h1>
-      <p class="subheading">Make informed decisions for healthier crops and sustainable farming.</p>
-    </div>
-    <div class="date-chip" id="todayDate">Today</div>
-  </div>
-
-  <div class="hero-banner">
-    <div class="hero-content">
-      <span class="hero-tag">GROW BETTER. FARM RESPONSIBLY.</span>
-      <h2>Healthy soil.<br><em>Healthier harvest.</em></h2>
-      <p>Understand your soil, monitor crop health and explore responsible pest management.</p>
-      <button class="button button-light" data-page="soil">Start soil analysis →</button>
-    </div>
-
-    <div class="hero-art">
-      <div class="sun-disc"></div>
-      <div class="hill hill-back"></div>
-      <div class="hill hill-front"></div>
-      <div class="plant plant-one"><i></i><i></i><b></b></div>
-      <div class="plant plant-two"><i></i><i></i><b></b></div>
-      <div class="plant plant-three"><i></i><i></i><b></b></div>
-    </div>
-  </div>
-
-  <div class="section-heading">
-    <div>
-      <h2>Your farm at a glance</h2>
-      <p>A quick overview of your workspace activity.</p>
-    </div>
-    <button class="text-button" data-page="reports">View activity →</button>
-  </div>
-
-  <div class="stats-grid">
-    <article class="stat-card">
-      <div class="stat-top"><span class="stat-icon green">♧</span><span class="stat-label">SAVED CROPS</span></div>
-      <strong id="cropCount">0</strong>
-      <small>Crop profiles in your library</small>
-    </article>
-
-    <article class="stat-card">
-      <div class="stat-top"><span class="stat-icon gold">◉</span><span class="stat-label">SOIL RECORDS</span></div>
-      <strong id="soilCount">0</strong>
-      <small>Soil reports saved locally</small>
-    </article>
-
-    <article class="stat-card">
-      <div class="stat-top"><span class="stat-icon blue">⌕</span><span class="stat-label">HEALTH CHECKS</span></div>
-      <strong id="checkCount">0</strong>
-      <small>Crop observations recorded</small>
-    </article>
-
-    <article class="stat-card">
-      <div class="stat-top"><span class="stat-icon violet">❀</span><span class="stat-label">ORGANIC TASKS</span></div>
-      <strong id="taskCount">0</strong>
-      <small>Practices marked complete</small>
-    </article>
-  </div>
-
-  <div class="dashboard-grid">
-    <section class="panel quick-panel">
-      <div class="panel-heading">
-        <div><h3>Quick actions</h3><p>Go directly to a farming tool.</p></div>
-      </div>
-
-      <div class="quick-grid">
-        <button class="quick-action" data-page="disease">
-          <span class="quick-icon coral">⌕</span>
-          <strong>Check crop disease</strong>
-          <small>Upload an affected plant photo</small>
-          <b>→</b>
-        </button>
-
-        <button class="quick-action" data-page="soil">
-          <span class="quick-icon lime">◉</span>
-          <strong>Analyse soil</strong>
-          <small>Review soil test parameters</small>
-          <b>→</b>
-        </button>
-
-        <button class="quick-action" data-page="organic">
-          <span class="quick-icon mint">❀</span>
-          <strong>Find organic options</strong>
-          <small>Explore sustainable practices</small>
-          <b>→</b>
-        </button>
-
-        <button class="quick-action" data-page="weather">
-          <span class="quick-icon sky">☼</span>
-          <strong>Weather advisory</strong>
-          <small>Check conditions for your area</small>
-          <b>→</b>
-        </button>
-      </div>
-    </section>
-
-    <section class="panel activity-panel">
-      <div class="panel-heading">
-        <div><h3>Recent activity</h3><p>Your latest actions.</p></div>
-      </div>
-      <div id="activityList" class="activity-list">
-        <div class="empty-state">
-          <span>◷</span>
-          <strong>No activity yet</strong>
-          <p>Your saved records will appear here.</p>
+    <div class="welcome-row">
+        <div>
+            <div class="eyebrow">YOUR AGRICULTURE COMPANION</div>
+            <h1>Good day, <span id="welcomeName">Farmer</span> ✳</h1>
+            <p class="subheading">
+                Make informed decisions for healthier crops and sustainable farming.
+            </p>
         </div>
-      </div>
-    </section>
-  </div>
 
-  <div class="notice-strip">
-    <span class="notice-symbol">!</span>
-    <div>
-      <strong>Responsible advisory notice</strong>
-      <p>Confirm diagnoses and pesticide decisions with a qualified agricultural officer.</p>
+        <div class="date-chip" id="todayDate">Today</div>
     </div>
-  </div>
+
+    <div class="hero-banner">
+        <div class="hero-content">
+            <span class="hero-tag">GROW BETTER. FARM RESPONSIBLY.</span>
+
+            <h2>Healthy soil.<br><em>Healthier harvest.</em></h2>
+
+            <p>
+                Understand your soil, monitor crop health and explore responsible pest management.
+            </p>
+
+            <button class="button button-light" data-page="soil">
+                Start soil analysis →
+            </button>
+        </div>
+
+        <div class="hero-art">
+            <div class="sun-disc"></div>
+            <div class="hill hill-back"></div>
+            <div class="hill hill-front"></div>
+            <div class="plant plant-one"><i></i><i></i><b></b></div>
+            <div class="plant plant-two"><i></i><i></i><b></b></div>
+            <div class="plant plant-three"><i></i><i></i><b></b></div>
+        </div>
+    </div>
+
+    <div class="section-heading">
+        <div>
+            <h2>Your farm at a glance</h2>
+            <p>A quick overview of your workspace activity.</p>
+        </div>
+
+        <button class="text-button" data-page="reports">
+            View activity →
+        </button>
+    </div>
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <span class="stat-icon green">♧</span>
+                <span class="stat-label">SAVED CROPS</span>
+            </div>
+            <strong id="cropCount">0</strong>
+            <small>Crop profiles in your library</small>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <span class="stat-icon gold">◉</span>
+                <span class="stat-label">SOIL RECORDS</span>
+            </div>
+            <strong id="soilCount">0</strong>
+            <small>Soil reports saved locally</small>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <span class="stat-icon blue">⌕</span>
+                <span class="stat-label">HEALTH CHECKS</span>
+            </div>
+            <strong id="checkCount">0</strong>
+            <small>Crop observations recorded</small>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <span class="stat-icon violet">❀</span>
+                <span class="stat-label">ORGANIC TASKS</span>
+            </div>
+            <strong id="taskCount">0</strong>
+            <small>Practices marked complete</small>
+        </article>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <section class="panel quick-panel">
+            <div class="panel-heading">
+                <div>
+                    <h3>Quick actions</h3>
+                    <p>Go directly to a farming tool.</p>
+                </div>
+            </div>
+
+            <div class="quick-grid">
+
+                <button class="quick-action" data-page="disease">
+                    <span class="quick-icon coral">⌕</span>
+                    <strong>Check crop disease</strong>
+                    <small>Upload an affected plant photo</small>
+                    <b>→</b>
+                </button>
+
+                <button class="quick-action" data-page="soil">
+                    <span class="quick-icon lime">◉</span>
+                    <strong>Analyse soil</strong>
+                    <small>Review soil test parameters</small>
+                    <b>→</b>
+                </button>
+
+                <button class="quick-action" data-page="organic">
+                    <span class="quick-icon mint">❀</span>
+                    <strong>Find organic options</strong>
+                    <small>Explore sustainable practices</small>
+                    <b>→</b>
+                </button>
+
+                <button class="quick-action" data-page="weather">
+                    <span class="quick-icon sky">☼</span>
+                    <strong>Weather advisory</strong>
+                    <small>Check conditions for your area</small>
+                    <b>→</b>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="panel activity-panel">
+            <div class="panel-heading">
+                <div>
+                    <h3>Recent activity</h3>
+                    <p>Your latest actions.</p>
+                </div>
+            </div>
+
+            <div id="activityList" class="activity-list">
+                <div class="empty-state">
+                    <span>◷</span>
+                    <strong>No activity yet</strong>
+                    <p>Your saved records will appear here.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="notice-strip">
+        <span class="notice-symbol">!</span>
+        <div>
+            <strong>Responsible advisory notice</strong>
+            <p>
+                Confirm diagnoses and pesticide decisions with a qualified agricultural officer.
+            </p>
+        </div>
+    </div>
 
 </section>
 
 <!-- SOIL ANALYSIS -->
 
 <section class="page" id="page-soil">
-  <div class="page-intro">
-    <div class="eyebrow">SOIL HEALTH</div>
-    <h1>Soil analysis</h1>
-    <p>Record soil test values and receive an educational interpretation.</p>
-  </div>
 
-  <div class="content-grid">
-    <section class="panel form-panel">
-      <div class="panel-heading"><h3>Enter soil test details</h3></div>
+    <div class="page-intro">
+        <div class="eyebrow">SOIL HEALTH</div>
+        <h1>Soil analysis</h1>
+        <p>Record soil test values and receive an educational interpretation.</p>
+    </div>
 
-      <form id="soilForm" class="form-grid">
-        <label class="field full">
-          <span>Report / field name</span>
-          <input id="soilName" type="text" placeholder="North field soil test" required>
-        </label>
+    <div class="content-grid">
 
-        <label class="field"><span>Soil pH</span><input id="soilPH" type="number" min="0" max="14" step="0.1" required></label>
-        <label class="field"><span>Organic carbon (%)</span><input id="soilCarbon" type="number" min="0" step="0.01"></label>
-        <label class="field"><span>Nitrogen (kg/ha)</span><input id="soilN" type="number" min="0"></label>
-        <label class="field"><span>Phosphorus (kg/ha)</span><input id="soilP" type="number" min="0"></label>
-        <label class="field"><span>Potassium (kg/ha)</span><input id="soilK" type="number" min="0"></label>
+        <section class="panel form-panel">
 
-        <label class="field">
-          <span>Soil type</span>
-          <select id="soilType">
-            <option value="">Select soil type</option>
-            <option>Red soil</option>
-            <option>Black soil</option>
-            <option>Alluvial soil</option>
-            <option>Laterite soil</option>
-            <option>Sandy soil</option>
-            <option>Clay soil</option>
-            <option>Loamy soil</option>
-          </select>
-        </label>
+            <div class="panel-heading">
+                <h3>Enter soil test details</h3>
+            </div>
 
-        <div class="field full">
-          <button class="button button-primary" type="submit">Analyse and save report →</button>
-        </div>
-      </form>
-    </section>
+            <form id="soilForm" class="form-grid">
 
-    <section class="panel result-panel">
-      <div class="panel-heading"><h3>Soil health overview</h3></div>
-      <div id="soilResult" class="result-placeholder">
-        <span class="large-result-icon">◉</span>
-        <strong>Your analysis will appear here</strong>
-        <p>Submit soil test values to see an interpretation.</p>
-      </div>
-    </section>
-  </div>
+                <label class="field full">
+                    <span>Report / field name</span>
+                    <input id="soilName" type="text"
+                        placeholder="North field soil test" required>
+                </label>
+
+                <label class="field">
+                    <span>Soil pH</span>
+                    <input id="soilPH" type="number"
+                        min="0" max="14" step="0.1" required>
+                </label>
+
+                <label class="field">
+                    <span>Organic carbon (%)</span>
+                    <input id="soilCarbon" type="number"
+                        min="0" step="0.01">
+                </label>
+
+                <label class="field">
+                    <span>Nitrogen (kg/ha)</span>
+                    <input id="soilN" type="number" min="0">
+                </label>
+
+                <label class="field">
+                    <span>Phosphorus (kg/ha)</span>
+                    <input id="soilP" type="number" min="0">
+                </label>
+
+                <label class="field">
+                    <span>Potassium (kg/ha)</span>
+                    <input id="soilK" type="number" min="0">
+                </label>
+
+                <label class="field">
+                    <span>Soil type</span>
+                    <select id="soilType">
+                        <option value="">Select soil type</option>
+                        <option>Red soil</option>
+                        <option>Black soil</option>
+                        <option>Alluvial soil</option>
+                        <option>Laterite soil</option>
+                        <option>Sandy soil</option>
+                        <option>Clay soil</option>
+                        <option>Loamy soil</option>
+                    </select>
+                </label>
+
+                <div class="field full">
+                    <button class="button button-primary" type="submit">
+                        Analyse and save report →
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="panel result-panel">
+            <div class="panel-heading">
+                <h3>Soil health overview</h3>
+            </div>
+
+            <div id="soilResult" class="result-placeholder">
+                <span class="large-result-icon">◉</span>
+                <strong>Your analysis will appear here</strong>
+                <p>Submit soil test values to see an interpretation.</p>
+            </div>
+        </section>
+
+    </div>
+
 </section>
 
 <!-- CROP LIBRARY -->
 
 <section class="page" id="page-crops">
-  <div class="page-intro">
-    <div class="eyebrow">CROP KNOWLEDGE</div>
-    <h1>Crop library</h1>
-    <p>Browse crop profiles and save crops you currently grow.</p>
-  </div>
-  <div class="toolbar">
-    <input id="cropSearch" class="search-input" type="search" placeholder="Search crops...">
-    <span id="cropLibraryCount"></span>
-  </div>
-  <div class="crop-grid" id="cropGrid"></div>
-</section>
 
+    <div class="page-intro">
+        <div class="eyebrow">CROP KNOWLEDGE</div>
+        <h1>Crop library</h1>
+        <p>Browse crop profiles and save crops you currently grow.</p>
+    </div>
+
+    <div class="toolbar">
+        <input id="cropSearch" class="search-input"
+            type="search" placeholder="Search crops...">
+        <span id="cropLibraryCount"></span>
+    </div>
+
+    <div class="crop-grid" id="cropGrid"></div>
+
+</section>
 <!-- DISEASE DETECTION -->
 
 <section class="page" id="page-disease">
 
-  <div class="page-intro">
-    <div class="eyebrow">CROP HEALTH ASSISTANT</div>
-    <h1>Plant disease detection</h1>
-    <p>Upload a photo from your gallery or capture a new photo of an affected leaf.</p>
-  </div>
-
-  <div class="notice-strip warning">
-    <span class="notice-symbol">!</span>
-    <div>
-      <strong>Screening, not a confirmed diagnosis</strong>
-      <p>Visual symptoms can overlap between diseases, pests and nutrient problems. Confirm findings with a qualified agricultural expert.</p>
+    <div class="page-intro">
+        <div class="eyebrow">AI-POWERED CROP HEALTH</div>
+        <h1>Plant disease detection</h1>
+        <p>Upload a plant leaf photograph for preliminary AI-based disease screening.</p>
     </div>
-  </div>
 
-  <div class="content-grid disease-layout">
+    <div class="content-grid">
 
-    <section class="panel upload-panel">
+        <section class="panel form-panel">
 
-      <div class="panel-heading">
+            <div class="panel-heading">
+                <h3>Analyse a plant image</h3>
+                <p>Select the crop and upload a clear leaf photograph.</p>
+            </div>
+
+            <label class="field">
+                <span>Select crop</span>
+
+                <select id="diseaseCrop" required>
+                    <option value="">Choose your crop</option>
+                    <option value="Tomato">Tomato</option>
+                    <option value="Rice">Rice</option>
+                    <option value="Maize">Maize</option>
+                    <option value="Chilli">Chilli</option>
+                    <option value="Cotton">Cotton</option>
+                    <option value="Potato">Potato</option>
+                    <option value="Groundnut">Groundnut</option>
+                    <option value="Ragi">Ragi</option>
+                    <option value="Other">Other / Not sure</option>
+                </select>
+            </label>
+
+            <div class="upload-area">
+
+                <div class="upload-icon">⌁</div>
+
+                <h3>Upload plant photograph</h3>
+
+                <p>Choose a clear image of the affected leaf.</p>
+
+                <label for="plantImage" class="button button-primary">
+                    Choose from gallery
+                </label>
+
+                <input
+                    type="file"
+                    id="plantImage"
+                    accept="image/jpeg,image/png,image/webp"
+                    hidden
+                >
+
+                <div class="upload-divider">OR</div>
+
+                <label for="cameraImage" class="button button-outline">
+                    📷 Capture with camera
+                </label>
+
+                <input
+                    type="file"
+                    id="cameraImage"
+                    accept="image/*"
+                    capture="environment"
+                    hidden
+                >
+
+                <small>Maximum image size: 10 MB</small>
+
+            </div>
+
+            <div id="imagePreviewWrap" class="image-preview-wrap hidden">
+
+                <h4>Selected photograph</h4>
+
+                <img
+                    id="imagePreview"
+                    src=""
+                    alt="Selected plant leaf photograph"
+                >
+
+                <button
+                    type="button"
+                    id="removeImage"
+                    class="button button-outline">
+                    Remove image
+                </button>
+
+            </div>
+
+            <button
+                type="button"
+                id="analyseImageButton"
+                class="button button-primary full-button"
+                disabled>
+                Analyse leaf image →
+            </button>
+
+        </section>
+
+        <section class="panel result-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h3>AI screening result</h3>
+                    <p>Preliminary model suggestions.</p>
+                </div>
+
+                <span class="status-badge">AI SCREENING</span>
+            </div>
+
+            <div id="diseaseResult" class="result-placeholder">
+
+                <span class="large-result-icon">⌕</span>
+
+                <strong>Waiting for a crop image</strong>
+
+                <p>
+                    Select a crop, upload a photograph and start the analysis.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <div class="notice-strip warning-strip">
+
+        <span class="notice-symbol">!</span>
+
         <div>
-          <h3>Upload crop photograph</h3>
-          <p>Choose an existing photo or use your camera.</p>
+            <strong>Important model limitation</strong>
+
+            <p>
+                AI predictions are preliminary suggestions, not confirmed
+                diagnoses. The model supports only specific crops and may
+                perform poorly on real field photographs. Consult an
+                agricultural expert before treatment.
+            </p>
         </div>
-        <span class="panel-kicker">IMAGE INPUT</span>
-      </div>
 
-      <label class="field">
-        <span>Select crop</span>
-        <select id="diseaseCrop">
-          <option value="">Choose crop</option>
-          <option>Tomato</option>
-          <option>Rice</option>
-          <option>Maize</option>
-          <option>Chilli</option>
-          <option>Cotton</option>
-          <option>Potato</option>
-          <option>Groundnut</option>
-          <option>Ragi</option>
-          <option>Other / Not sure</option>
-        </select>
-      </label>
+    </div>
 
-      <!-- GALLERY UPLOAD: No capture attribute -->
-      <label class="upload-zone" for="plantImage" id="uploadZone">
-        <input
-          id="plantImage"
-          type="file"
-          accept="image/jpeg,image/png,image/webp,image/*"
-        >
-        <span class="upload-cloud">↑</span>
-        <strong>Choose photo from gallery</strong>
-        <small>Tap here to select an existing image · JPG, PNG or WEBP · Maximum 10 MB</small>
-      </label>
-
-      <!-- CAMERA OPTION -->
-      <label class="upload-zone camera-zone" for="cameraImage">
-        <input
-          id="cameraImage"
-          type="file"
-          accept="image/*"
-          capture="environment"
-        >
-        <span class="upload-cloud">📷</span>
-        <strong>Capture a new photo</strong>
-        <small>Open your phone camera and photograph the affected plant.</small>
-      </label>
-
-      <div id="imagePreviewWrap" class="image-preview-wrap hidden">
-        <img id="imagePreview" alt="Selected crop preview">
-        <button type="button" id="removeImage" class="text-button">Remove image</button>
-      </div>
-
-      <button
-        id="analyseImageButton"
-        class="button button-primary full-button"
-        type="button"
-        disabled
-      >
-        Prepare image for analysis →
-      </button>
-
-      <p class="small-note">
-        Your selected image is previewed locally. AI disease diagnosis requires a separately configured and validated AI model.
-      </p>
-
-    </section>
-
-    <section class="panel result-panel">
-      <div class="panel-heading">
-        <div>
-          <h3>Screening result</h3>
-          <p>Analysis and guidance will be displayed here.</p>
-        </div>
-      </div>
-
-      <div id="diseaseResult" class="result-placeholder">
-        <span class="large-result-icon">⌕</span>
-        <strong>Waiting for a crop image</strong>
-        <p>Choose a crop and add a photograph to continue.</p>
-      </div>
-    </section>
-
-  </div>
 </section>
+
 
 <!-- PESTICIDE ADVISORY -->
 
 <section class="page" id="page-pesticide">
-  <div class="page-intro">
-    <div class="eyebrow">RESPONSIBLE CROP PROTECTION</div>
-    <h1>Pesticide advisory</h1>
-    <p>Learn how to evaluate pesticide information safely.</p>
-  </div>
 
-  <div class="info-grid">
-    <article class="info-card"><span>01</span><h3>Identify the problem first</h3><p>Confirm the pest or disease with a qualified agricultural expert.</p></article>
-    <article class="info-card"><span>02</span><h3>Check approved use</h3><p>Verify product registration, crop suitability and current label instructions.</p></article>
-    <article class="info-card"><span>03</span><h3>Protect people and nature</h3><p>Follow protective equipment, re-entry and pre-harvest requirements.</p></article>
-  </div>
+    <div class="page-intro">
+        <div class="eyebrow">RESPONSIBLE CROP PROTECTION</div>
+        <h1>Pesticide advisory</h1>
+        <p>Understand safe pesticide practices and responsible pest management.</p>
+    </div>
 
-  <div class="notice-strip warning">
-    <span class="notice-symbol">!</span>
-    <div><strong>No guessed dosage or chemical mixtures</strong><p>Always follow approved product labels and local agricultural authority guidance.</p></div>
-  </div>
+    <div class="notice-strip warning-strip">
+
+        <span class="notice-symbol">!</span>
+
+        <div>
+            <strong>Safety comes first</strong>
+
+            <p>
+                Never select or apply a pesticide based only on an AI prediction.
+                Always follow the product label and local agricultural
+                department recommendations.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="card-grid">
+
+        <article class="panel info-card">
+            <span class="stat-icon green">01</span>
+            <h3>Identify the problem</h3>
+            <p>
+                Confirm whether the crop problem is caused by insects,
+                fungal disease, bacteria, viruses or environmental stress.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon gold">02</span>
+            <h3>Choose responsibly</h3>
+            <p>
+                Use only products registered for the crop and target pest
+                in your location. Seek qualified agricultural advice.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon blue">03</span>
+            <h3>Follow the label</h3>
+            <p>
+                Follow label instructions for application, protective
+                equipment, restrictions and waiting periods.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon violet">04</span>
+            <h3>Protect the environment</h3>
+            <p>
+                Prevent contamination of water, soil, livestock,
+                pollinators and nearby people.
+            </p>
+        </article>
+
+    </div>
+
+    <section class="panel">
+
+        <div class="panel-heading">
+            <h3>Before applying any pesticide</h3>
+        </div>
+
+        <ul class="advisory-list">
+            <li>Confirm the pest or disease correctly.</li>
+            <li>Check whether non-chemical control methods are suitable.</li>
+            <li>Read the complete product label.</li>
+            <li>Wear the recommended personal protective equipment.</li>
+            <li>Keep children and animals away from application areas.</li>
+            <li>Follow the specified re-entry and pre-harvest intervals.</li>
+            <li>Dispose of containers according to local regulations.</li>
+        </ul>
+
+    </section>
+
 </section>
+
 
 <!-- ORGANIC ALTERNATIVES -->
 
 <section class="page" id="page-organic">
-  <div class="page-intro">
-    <div class="eyebrow">SUSTAINABLE FARMING</div>
-    <h1>Organic alternatives</h1>
-    <p>Explore prevention-first and lower-impact farming approaches.</p>
-  </div>
 
-  <div class="info-grid">
-    <article class="info-card"><span>01</span><h3>Neem-based products</h3><p>Some registered neem products may help manage certain pests. Check approved use.</p></article>
-    <article class="info-card"><span>02</span><h3>Mechanical control</h3><p>Hand removal, pruning and physical barriers can help in suitable situations.</p></article>
-    <article class="info-card"><span>03</span><h3>Biological control</h3><p>Beneficial insects and approved biological agents can support pest management.</p></article>
-    <article class="info-card"><span>04</span><h3>Soil health practices</h3><p>Composting, crop rotation and mulching support resilient crops.</p></article>
-  </div>
+    <div class="page-intro">
+        <div class="eyebrow">SUSTAINABLE AGRICULTURE</div>
+        <h1>Organic alternatives</h1>
+        <p>Explore practices that support soil health and sustainable farming.</p>
+    </div>
+
+    <div class="card-grid">
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🌿</div>
+            <h3>Composting</h3>
+            <p>
+                Convert suitable biodegradable farm and household
+                organic waste into compost.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🌱</div>
+            <h3>Green manure</h3>
+            <p>
+                Grow suitable plants and incorporate their biomass
+                into the soil to support organic matter.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🐞</div>
+            <h3>Biological control</h3>
+            <p>
+                Support beneficial organisms that naturally help
+                manage certain agricultural pests.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🌾</div>
+            <h3>Crop rotation</h3>
+            <p>
+                Rotate suitable crops to improve farm diversity
+                and help manage some pest and disease cycles.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🍂</div>
+            <h3>Mulching</h3>
+            <p>
+                Use suitable organic mulch to conserve soil moisture
+                and help manage weeds.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">💧</div>
+            <h3>Water management</h3>
+            <p>
+                Use appropriate irrigation and drainage practices
+                to maintain suitable soil moisture.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="notice-strip">
+        <span class="notice-symbol">i</span>
+        <div>
+            <strong>Remember</strong>
+            <p>
+                Organic does not automatically mean harmless.
+                Use approved inputs correctly and follow local guidance.
+            </p>
+        </div>
+    </div>
+
 </section>
 
-<!-- IPM -->
+
+<!-- INTEGRATED PEST MANAGEMENT -->
 
 <section class="page" id="page-ipm">
-  <div class="page-intro">
-    <div class="eyebrow">INTEGRATED PEST MANAGEMENT</div>
-    <h1>IPM guidance</h1>
-    <p>Combine preventive, cultural, mechanical and biological measures.</p>
-  </div>
 
-  <div class="steps-list">
-    <article><b>1</b><div><h3>Prevent</h3><p>Use healthy planting material, crop rotation and field sanitation.</p></div></article>
-    <article><b>2</b><div><h3>Monitor</h3><p>Inspect crops regularly and record pest levels and symptoms.</p></div></article>
-    <article><b>3</b><div><h3>Use non-chemical controls</h3><p>Consider suitable cultural, mechanical and biological methods.</p></div></article>
-    <article><b>4</b><div><h3>Use chemicals only when justified</h3><p>Seek expert advice and follow registered product labels.</p></div></article>
-  </div>
+    <div class="page-intro">
+        <div class="eyebrow">INTEGRATED PEST MANAGEMENT</div>
+        <h1>IPM guidance</h1>
+        <p>Combine different approaches to manage crop pests responsibly.</p>
+    </div>
+
+    <div class="hero-banner compact-hero">
+
+        <div class="hero-content">
+            <span class="hero-tag">SMARTER PEST MANAGEMENT</span>
+
+            <h2>Prevention before<br><em>intervention.</em></h2>
+
+            <p>
+                Integrated Pest Management combines monitoring,
+                prevention and appropriate control methods.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="card-grid">
+
+        <article class="panel info-card">
+            <span class="stat-icon green">01</span>
+            <h3>Prevention</h3>
+            <p>
+                Use healthy planting material, crop rotation,
+                suitable varieties and field sanitation.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon gold">02</span>
+            <h3>Monitoring</h3>
+            <p>
+                Inspect plants regularly and record pest populations
+                and visible crop symptoms.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon blue">03</span>
+            <h3>Biological methods</h3>
+            <p>
+                Conserve beneficial insects and use suitable
+                biological control methods where recommended.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon violet">04</span>
+            <h3>Mechanical methods</h3>
+            <p>
+                Use appropriate traps, barriers and manual removal
+                where practical and effective.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon coral">05</span>
+            <h3>Cultural methods</h3>
+            <p>
+                Use proper spacing, crop rotation, sanitation
+                and water management.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <span class="stat-icon green">06</span>
+            <h3>Responsible chemical control</h3>
+            <p>
+                When necessary, use only suitable registered products
+                according to label instructions and expert guidance.
+            </p>
+        </article>
+
+    </div>
+
 </section>
 
-<!-- WEATHER -->
+
+<!-- WEATHER ADVISORY -->
 
 <section class="page" id="page-weather">
-  <div class="page-intro">
-    <div class="eyebrow">LOCAL CONDITIONS</div>
-    <h1>Weather advisory</h1>
-    <p>Weather integration for current conditions and crop-care precautions.</p>
-  </div>
 
-  <section class="panel weather-panel">
-    <div class="weather-placeholder">
-      <span>☼</span>
-      <h3>Connect live weather</h3>
-      <p>Live weather requires a configured weather provider.</p>
-      <div class="weather-form">
-        <input id="weatherCity" class="search-input" placeholder="Enter city or district" value="Mysuru">
-        <button class="button button-primary" id="weatherButton">Check weather</button>
-      </div>
-      <div id="weatherResult" class="weather-result"></div>
+    <div class="page-intro">
+        <div class="eyebrow">CLIMATE-AWARE FARMING</div>
+        <h1>Weather advisory</h1>
+        <p>Understand how weather conditions can influence farm activities.</p>
     </div>
-  </section>
+
+    <section class="panel">
+
+        <div class="panel-heading">
+            <div>
+                <h3>Weather information</h3>
+                <p>Live weather service is not connected in this version.</p>
+            </div>
+
+            <span class="status-badge">DEMO</span>
+        </div>
+
+        <div class="weather-placeholder">
+
+            <div class="weather-symbol">☼</div>
+
+            <h2>Plan farming activities wisely</h2>
+
+            <p>
+                Check a trusted local weather forecast before irrigation,
+                spraying, harvesting or other field operations.
+            </p>
+
+            <button
+                type="button"
+                class="button button-primary"
+                id="weatherButton">
+                Check weather connection
+            </button>
+
+        </div>
+
+    </section>
+
+    <div class="card-grid">
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🌧️</div>
+            <h3>Rainfall</h3>
+            <p>
+                Consider rainfall forecasts when planning irrigation
+                and field operations.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🌡️</div>
+            <h3>Temperature</h3>
+            <p>
+                Monitor temperature conditions that may affect
+                crop growth and plant stress.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">💨</div>
+            <h3>Wind</h3>
+            <p>
+                Wind conditions matter for spraying operations.
+                Follow label restrictions and local advice.
+            </p>
+        </article>
+
+    </div>
+
 </section>
 
-<!-- ACADEMY -->
+
+<!-- FARMING ACADEMY -->
 
 <section class="page" id="page-academy">
-  <div class="page-intro">
-    <div class="eyebrow">LEARN & GROW</div>
-    <h1>Organic farming academy</h1>
-    <p>Practical learning topics for sustainable farms.</p>
-  </div>
 
-  <div class="info-grid">
-    <article class="info-card"><span>GUIDE 01</span><h3>Composting basics</h3><p>Convert organic residues into useful compost with suitable moisture and aeration.</p></article>
-    <article class="info-card"><span>GUIDE 02</span><h3>Crop rotation</h3><p>Plan crop sequences to support soil health and interrupt pest cycles.</p></article>
-    <article class="info-card"><span>GUIDE 03</span><h3>Mulching</h3><p>Use suitable mulch to conserve moisture and suppress weeds.</p></article>
-    <article class="info-card"><span>GUIDE 04</span><h3>Biological control</h3><p>Understand beneficial organisms in integrated pest management.</p></article>
-  </div>
+    <div class="page-intro">
+        <div class="eyebrow">LEARN AND GROW</div>
+        <h1>Farming academy</h1>
+        <p>Learn the fundamentals of healthy crops and sustainable agriculture.</p>
+    </div>
+
+    <div class="card-grid">
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🌱</div>
+            <h3>Soil health basics</h3>
+            <p>
+                Learn about soil pH, organic carbon, nutrients
+                and soil conservation.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🔬</div>
+            <h3>Plant disease awareness</h3>
+            <p>
+                Understand common symptoms and why correct
+                disease identification matters.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">🛡️</div>
+            <h3>Pesticide safety</h3>
+            <p>
+                Learn about product labels, protective equipment
+                and safe storage practices.
+            </p>
+        </article>
+
+        <article class="panel info-card">
+            <div class="feature-emoji">♻️</div>
+            <h3>Organic farming</h3>
+            <p>
+                Explore composting, crop rotation, mulching
+                and other sustainable methods.
+            </p>
+        </article>
+
+    </div>
+
 </section>
-
-<!-- CALENDAR -->
+<!-- FARMING CALENDAR -->
 
 <section class="page" id="page-calendar">
-  <div class="page-intro">
-    <div class="eyebrow">FARM PLANNING</div>
-    <h1>Crop health calendar</h1>
-    <p>Record important crop monitoring activities.</p>
-  </div>
 
-  <section class="panel form-panel compact-panel">
-    <form id="calendarForm" class="form-grid">
-      <label class="field"><span>Activity</span><input id="calendarActivity" placeholder="Inspect tomato leaves" required></label>
-      <label class="field"><span>Date</span><input id="calendarDate" type="date" required></label>
-      <div class="field full"><button class="button button-primary" type="submit">Add calendar activity</button></div>
-    </form>
-  </section>
+    <div class="page-intro">
+        <div class="eyebrow">PLAN YOUR FARM ACTIVITIES</div>
+        <h1>Farming calendar</h1>
+        <p>Schedule and manage your important farming activities.</p>
+    </div>
 
-  <div class="panel list-panel">
-    <div class="panel-heading"><h3>Planned activities</h3></div>
-    <div id="calendarList" class="simple-list"></div>
-  </div>
+    <div class="content-grid">
+
+        <section class="panel">
+
+            <div class="panel-heading">
+                <h3>Add farming activity</h3>
+                <p>Record an upcoming task.</p>
+            </div>
+
+            <form id="calendarForm">
+
+                <label class="field">
+                    <span>Activity</span>
+
+                    <input
+                        type="text"
+                        id="calendarActivity"
+                        placeholder="Example: Apply compost"
+                        required
+                    >
+                </label>
+
+                <label class="field">
+                    <span>Date</span>
+
+                    <input
+                        type="date"
+                        id="calendarDate"
+                        required
+                    >
+                </label>
+
+                <button type="submit" class="button button-primary full-button">
+                    + Add activity
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <div class="panel-heading">
+                <h3>Scheduled activities</h3>
+                <span class="status-badge">MY CALENDAR</span>
+            </div>
+
+            <div id="calendarList" class="activity-list">
+                <p class="empty-state">No activities scheduled yet.</p>
+            </div>
+
+        </section>
+
+    </div>
+
 </section>
 
-<!-- TRACKER -->
+
+<!-- ORGANIC FARMING TRACKER -->
 
 <section class="page" id="page-tracker">
-  <div class="page-intro">
-    <div class="eyebrow">SUSTAINABILITY JOURNEY</div>
-    <h1>Organic transition tracker</h1>
-    <p>Track sustainable practices on your farm.</p>
-  </div>
-  <div class="tracker-grid" id="trackerGrid"></div>
+
+    <div class="page-intro">
+        <div class="eyebrow">TRACK SUSTAINABLE PRACTICES</div>
+        <h1>Organic farming tracker</h1>
+        <p>Explore and track sustainable farming practices.</p>
+    </div>
+
+    <section class="panel">
+
+        <div class="panel-heading">
+            <div>
+                <h3>Farming practice checklist</h3>
+                <p>Mark the practices you have completed.</p>
+            </div>
+
+            <span class="status-badge">MY PROGRESS</span>
+        </div>
+
+        <div id="trackerGrid" class="tracker-grid">
+
+            <p class="empty-state">Loading farming practices...</p>
+
+        </div>
+
+    </section>
+
 </section>
 
-<!-- REPORTS -->
+
+<!-- REPORTS AND HISTORY -->
 
 <section class="page" id="page-reports">
-  <div class="page-intro">
-    <div class="eyebrow">YOUR FARM RECORDS</div>
-    <h1>Reports & history</h1>
-    <p>Review records saved in this browser.</p>
-  </div>
 
-  <div class="panel list-panel">
-    <div class="panel-heading">
-      <h3>Recent activity</h3>
-      <button class="text-button" id="clearHistory">Clear history</button>
+    <div class="page-intro">
+        <div class="eyebrow">YOUR FARMING RECORDS</div>
+        <h1>Reports & history</h1>
+        <p>Review your saved soil analyses and farming activities.</p>
     </div>
-    <div id="historyList" class="simple-list"></div>
-  </div>
+
+    <section class="panel">
+
+        <div class="panel-heading">
+
+            <div>
+                <h3>Activity history</h3>
+                <p>Your recent activities saved in this browser.</p>
+            </div>
+
+            <button
+                type="button"
+                id="clearHistory"
+                class="button button-outline">
+                Clear history
+            </button>
+
+        </div>
+
+        <div id="historyList" class="activity-list">
+
+            <p class="empty-state">No history available yet.</p>
+
+        </div>
+
+    </section>
+
+    <div class="notice-strip">
+
+        <span class="notice-symbol">i</span>
+
+        <div>
+            <strong>Local data storage</strong>
+
+            <p>
+                Your records are stored in this browser using local storage.
+                Clearing browser data may remove these records.
+            </p>
+        </div>
+
+    </div>
+
 </section>
 
-<!-- ADMIN -->
+
+<!-- ADMIN DASHBOARD -->
 
 <section class="page" id="page-admin">
-  <div class="page-intro">
-    <div class="eyebrow">LOCAL MANAGEMENT</div>
-    <h1>Admin centre</h1>
-    <p>Overview of records stored in this browser.</p>
-  </div>
 
-  <div class="stats-grid admin-stats">
-    <article class="stat-card"><div class="stat-label">SAVED CROPS</div><strong id="adminCrops">0</strong></article>
-    <article class="stat-card"><div class="stat-label">SOIL REPORTS</div><strong id="adminSoils">0</strong></article>
-    <article class="stat-card"><div class="stat-label">ACTIVITY RECORDS</div><strong id="adminActivities">0</strong></article>
-  </div>
+    <div class="page-intro">
+        <div class="eyebrow">SYSTEM OVERVIEW</div>
+        <h1>Admin dashboard</h1>
+        <p>View an overview of the activity recorded in AGROSHIELD.</p>
+    </div>
 
-  <div class="notice-strip warning">
-    <span class="notice-symbol">!</span>
-    <div><strong>Local prototype management</strong><p>This admin view is local to this browser and does not manage other users.</p></div>
-  </div>
+    <div class="stats-grid">
+
+        <article class="stat-card">
+            <div class="stat-icon green">🌾</div>
+
+            <div>
+                <span>Total crop records</span>
+                <h2 id="adminCrops">0</h2>
+            </div>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-icon gold">🌱</div>
+
+            <div>
+                <span>Soil analyses</span>
+                <h2 id="adminSoils">0</h2>
+            </div>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-icon blue">📋</div>
+
+            <div>
+                <span>Recorded activities</span>
+                <h2 id="adminActivities">0</h2>
+            </div>
+        </article>
+
+    </div>
+
+    <section class="panel">
+
+        <div class="panel-heading">
+            <h3>About this dashboard</h3>
+        </div>
+
+        <p>
+            This dashboard displays a summary of the records available
+            in the current browser. It is a project overview panel,
+            not a secure multi-user administration system.
+        </p>
+
+    </section>
+
 </section>
 
+
+<!-- FOOTER -->
+
 <footer class="main-footer">
-  <span>© 2026 AGROSHIELD</span>
-  <span>Smart guidance for sustainable agriculture</span>
+
+    <span>© 2026 AGROSHIELD</span>
+
+    <span>Smart guidance for sustainable agriculture</span>
+
 </footer>
 
-  </main></div><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="script.js"></script><!-- IMAGE UPLOAD AND CAMERA PREVIEW --><script>
-(function () {
-  const galleryInput = document.getElementById("plantImage");
-  const cameraInput = document.getElementById("cameraImage");
-  const preview = document.getElementById("imagePreview");
-  const previewWrap = document.getElementById("imagePreviewWrap");
-  const analyseButton = document.getElementById("analyseImageButton");
-  const removeButton = document.getElementById("removeImage");
-  const result = document.getElementById("diseaseResult");
+</main>
 
-  if (!galleryInput || !cameraInput) return;
+</div>
 
-  let currentImageURL = null;
 
-  function handleImage(file) {
-    if (!file) return;
+<!-- TOAST NOTIFICATION -->
 
-    if (!file.type.startsWith("image/")) {
-      alert("Please select a valid image.");
-      return;
-    }
+<div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite">
+</div>
 
-    if (file.size > 10 * 1024 * 1024) {
-      alert("Image size must be less than 10 MB.");
-      return;
-    }
 
-    if (currentImageURL) {
-      URL.revokeObjectURL(currentImageURL);
-    }
+<!-- JAVASCRIPT -->
 
-    currentImageURL = URL.createObjectURL(file);
-
-    preview.src = currentImageURL;
-    previewWrap.classList.remove("hidden");
-    analyseButton.disabled = false;
-
-    result.innerHTML = `
-      <span class="large-result-icon">✓</span>
-      <strong>Image selected successfully</strong>
-      <p>Your crop photograph is ready for the next analysis stage.</p>
-    `;
-
-    galleryInput.value = "";
-    cameraInput.value = "";
-  }
-
-  galleryInput.addEventListener("change", function () {
-    handleImage(this.files[0]);
-  });
-
-  cameraInput.addEventListener("change", function () {
-    handleImage(this.files[0]);
-  });
-
-  removeButton.addEventListener("click", function () {
-    if (currentImageURL) {
-      URL.revokeObjectURL(currentImageURL);
-      currentImageURL = null;
-    }
-
-    preview.src = "";
-    previewWrap.classList.add("hidden");
-    analyseButton.disabled = true;
-    galleryInput.value = "";
-    cameraInput.value = "";
-
-    result.innerHTML = `
-      <span class="large-result-icon">⌕</span>
-      <strong>Waiting for a crop image</strong>
-      <p>Choose a crop and add a photograph to continue.</p>
-    `;
-  });
-
-  analyseButton.addEventListener("click", function () {
-    if (!preview.src || preview.src === window.location.href) return;
-
-    const crop = document.getElementById("diseaseCrop").value;
-
-    if (!crop) {
-      alert("Please select your crop first.");
-      return;
-    }
-
-    result.innerHTML = `
-      <span class="large-result-icon">✓</span>
-      <strong>Image prepared successfully</strong>
-      <p>Crop: ${crop}</p>
-      <p>Your image has been selected and previewed. Actual disease identification requires integration with a validated AI disease-detection model.</p>
-      <p><strong>Important:</strong> Do not use this image preview as a confirmed diagnosis.</p>
-    `;
-  });
-})();
-</script></body>
-      </html>
 <script src="script.js"></script>
+
+</body>
+</html>
