@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123c2b">
+  <meta name="description" content="AGROSHIELD - Smart Pesticide Advisory and Organic Farming Awareness System">
+  <title>AGROSHIELD | Smart Farming Advisory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard" aria-label="AGROSHIELD home">
+        <span class="brand-mark">A</span>
+        <span><strong>AGROSHIELD</strong><small>SMART FARMING</small></span>
+      </a>
+
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
+        <button class="nav-item" data-page="soil"><span class="nav-icon">◉</span>Soil Analysis</button>
+        <button class="nav-item" data-page="crops"><span class="nav-icon">♧</span>Crop Library</button>
+        <button class="nav-item" data-page="disease"><span class="nav-icon">⌕</span>Disease Detection</button>
+        <button class="nav-item" data-page="pesticide"><span class="nav-icon">✳</span>Pesticide Advisory</button>
+        <button class="nav-item" data-page="organic"><span class="nav-icon">❀</span>Organic Alternatives</button>
+        <button class="nav-item" data-page="ipm"><span class="nav-icon">⟡</span>IPM Guidance</button>
+        <button class="nav-item" data-page="weather"><span class="nav-icon">☼</span>Weather Advisory</button>
+      </nav>
+
+      <div class="sidebar-label second-label">LEARNING & MANAGEMENT</div>
+      <nav class="main-nav" aria-label="Learning and management">
+        <button class="nav-item" data-page="academy"><span class="nav-icon">▤</span>Farming Academy</button>
+        <button class="nav-item" data-page="calendar"><span class="nav-icon">▦</span>Crop Calendar</button>
+        <button class="nav-item" data-page="tracker"><span class="nav-icon">◷</span>Organic Tracker</button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">▧</span>Reports & History</button>
+        <button class="nav-item" data-page="admin"><span class="nav-icon">⚙</span>Admin Centre</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">?</div>
+          <strong>Need farming help?</strong>
+          <p>Explore practical guides and safe farming practices.</p>
+          <button data-page="academy" class="help-link">Visit knowledge centre <span>→</span></button>
+        </div>
+        <div class="sidebar-foot">AGROSHIELD <span>•</span> Prototype v1.0</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="breadcrumbTitle">Dashboard</strong></div>
+        <div class="top-actions">
+          <button class="icon-button" id="notificationButton" aria-label="Notifications">♧<i></i></button>
+          <div class="profile">
+            <div class="avatar">F</div>
+            <div class="profile-copy"><strong id="profileName">Farmer</strong><small>Farm account</small></div>
+          </div>
+        </div>
+      </header>
+
+      <section class="page active-page" id="page-dashboard">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR AGRICULTURE COMPANION</div>
+            <h1>Good day, <span id="welcomeName">Farmer</span> <span class="wave">✳</span></h1>
+            <p class="subheading">Make informed decisions for healthier crops and more sustainable farming.</p>
+          </div>
+          <div class="date-chip"><span>▦</span><span id="todayDate">Today</span></div>
+        </div>
+
+        <div class="hero-banner">
+          <div class="hero-content">
+            <span class="hero-tag">GROW BETTER. FARM RESPONSIBLY.</span>
+            <h2>Healthy soil.<br><em>Healthier harvest.</em></h2>
+            <p>Understand your soil, monitor crop health and explore responsible pest management with one connected farming workspace.</p>
+            <button class="button button-light" data-page="soil">Start soil analysis <span>→</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="sun-disc"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+            <div class="plant plant-one"><i></i><i></i><b></b></div>
+            <div class="plant plant-two"><i></i><i></i><b></b></div>
+            <div class="plant plant-three"><i></i><i></i><b></b></div>
+          </div>
+          <div class="hero-index">01 <span>/ 03</span></div>
+        </div>
+
+        <div class="section-heading">
+          <div><h2>Your farm at a glance</h2><p>A quick overview of your workspace activity.</p></div>
+          <button class="text-button" data-page="reports">View activity <span>→</span></button>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span class="stat-icon green">♧</span><span class="stat-label">SAVED CROPS</span></div><strong id="cropCount">0</strong><small>Crop profiles in your library</small></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-icon gold">◉</span><span class="stat-label">SOIL RECORDS</span></div><strong id="soilCount">0</strong><small>Soil reports saved locally</small></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-icon blue">⌕</span><span class="stat-label">HEALTH CHECKS</span></div><strong id="checkCount">0</strong><small>Crop observations recorded</small></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-icon violet">❀</span><span class="stat-label">ORGANIC TASKS</span></div><strong id="taskCount">0</strong><small>Practices marked complete</small></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel quick-panel">
+            <div class="panel-heading"><div><h3>Quick actions</h3><p>Go directly to a farming tool.</p></div><span class="panel-kicker">TOOLS</span></div>
+            <div class="quick-grid">
+              <button class="quick-action" data-page="disease"><span class="quick-icon coral">⌕</span><strong>Check crop disease</strong><small>Upload an affected plant photo</small><b>→</b></button>
+              <button class="quick-action" data-page="soil"><span class="quick-icon lime">◉</span><strong>Analyse soil</strong><small>Review soil test parameters</small><b>→</b></button>
+              <button class="quick-action" data-page="organic"><span class="quick-icon mint">❀</span><strong>Find organic options</strong><small>Explore sustainable practices</small><b>→</b></button>
+              <button class="quick-action" data-page="weather"><span class="quick-icon sky">☼</span><strong>Weather advisory</strong><small>Check conditions for your area</small><b>→</b></button>
+            </div>
+          </section>
+
+          <section class="panel activity-panel">
+            <div class="panel-heading"><div><h3>Recent activity</h3><p>Your latest actions on AGROSHIELD.</p></div><span class="activity-live"><i></i> LOCAL</span></div>
+            <div id="activityList" class="activity-list">
+              <div class="empty-state"><span>◷</span><strong>No activity yet</strong><p>Your soil analyses, crop checks and saved records will appear here.</p></div>
+            </div>
+          </section>
+        </div>
+
+        <section class="notice-strip"><span class="notice-symbol">!</span><div><strong>Responsible advisory notice</strong><p>AGROSHIELD provides educational decision support. Confirm disease diagnoses and all pesticide decisions with a qualified agricultural officer and follow the approved product label.</p></div></section>
+      </section>
+
+      <section class="page" id="page-soil">
+        <div class="page-intro"><div class="eyebrow">SOIL HEALTH</div><h1>Soil analysis</h1><p>Record soil test values and receive an educational interpretation of the parameters.</p></div>
+        <div class="content-grid">
+          <section class="panel form-panel">
+            <div class="panel-heading"><div><h3>Enter soil test details</h3><p>Enter values from your laboratory report.</p></div><span class="panel-kicker">SOIL REPORT</span></div>
+            <form id="soilForm" class="form-grid">
+              <label class="field full"><span>Report / field name</span><input id="soilName" type="text" placeholder="e.g. North field soil test" required maxlength="60"></label>
+              <label class="field"><span>Soil pH</span><input id="soilPH" type="number" min="0" max="14" step="0.1" placeholder="e.g. 6.5" required></label>
+              <label class="field"><span>Organic carbon (%)</span><input id="soilCarbon" type="number" min="0" max="20" step="0.01" placeholder="e.g. 0.6"></label>
+              <label class="field"><span>Nitrogen (kg/ha)</span><input id="soilN" type="number" min="0" step="0.1" placeholder="Optional"></label>
+              <label class="field"><span>Phosphorus (kg/ha)</span><input id="soilP" type="number" min="0" step="0.1" placeholder="Optional"></label>
+              <label class="field"><span>Potassium (kg/ha)</span><input id="soilK" type="number" min="0" step="0.1" placeholder="Optional"></label>
+              <label class="field"><span>Soil type</span><select id="soilType"><option value="">Select soil type</option><option>Red soil</option><option>Black soil</option><option>Alluvial soil</option><option>Laterite soil</option><option>Sandy soil</option><option>Clay soil</option><option>Loamy soil</option></select></label>
+              <div class="field full"><button class="button button-primary" type="submit">Analyse and save report <span>→</span></button></div>
+            </form>
+          </section>
+          <section class="panel result-panel"><div class="panel-heading"><div><h3>Soil health overview</h3><p>Your latest local analysis.</p></div></div><div id="soilResult" class="result-placeholder"><span class="large-result-icon">◉</span><strong>Your analysis will appear here</strong><p>Submit soil test values to see a basic interpretation and suggested next steps.</p></div></section>
+        </div>
+      </section>
+
+      <section class="page" id="page-crops">
+        <div class="page-intro"><div class="eyebrow">CROP KNOWLEDGE</div><h1>Crop library</h1><p>Browse crop profiles and save the crops you currently grow.</p></div>
+        <div class="toolbar"><input id="cropSearch" class="search-input" type="search" placeholder="Search crops..."><span class="muted" id="cropLibraryCount"></span></div>
+        <div class="crop-grid" id="cropGrid"></div>
+      </section>
+
+      <section class="page" id="page-disease">
+        <div class="page-intro"><div class="eyebrow">CROP HEALTH ASSISTANT</div><h1>Plant disease detection</h1><p>Upload a clear photo of an affected leaf or plant for AI-assisted screening.</p></div>
+        <div class="notice-strip warning"><span class="notice-symbol">!</span><div><strong>Screening, not a confirmed diagnosis</strong><p>Visual symptoms can overlap between diseases, pests and nutrient problems. Do not apply a pesticide based only on an image result. This upload interface will be connected to a validated plant-disease model in the AI integration stage.</p></div></div>
+        <div class="content-grid disease-layout">
+          <section class="panel upload-panel"><div class="panel-heading"><div><h3>Upload crop photograph</h3><p>Use a well-lit, focused image showing the affected area.</p></div><span class="panel-kicker">IMAGE INPUT</span></div>
+            <label class="field"><span>Select crop</span><select id="diseaseCrop"><option value="">Choose crop</option><option>Tomato</option><option>Rice</option><option>Maize</option><option>Chilli</option><option>Cotton</option><option>Potato</option><option>Groundnut</option><option>Ragi</option><option>Other / Not sure</option></select></label>
+            <label class="upload-zone" for="plantImage" id="uploadZone"><input id="plantImage" type="file" accept="image/*" capture="environment"><span class="upload-cloud">↑</span><strong>Click to upload or take a photo</strong><small>JPG, PNG or WEBP · Maximum 10 MB</small></label>
+            <div id="imagePreviewWrap" class="image-preview-wrap hidden"><img id="imagePreview" alt="Selected crop preview"><button type="button" id="removeImage" class="text-button">Remove image</button></div>
+            <button id="analyseImageButton" class="button button-primary full-button" type="button" disabled>Prepare image for analysis <span>→</span></button>
+            <p class="small-note">In this foundation version, the image is previewed locally and is not uploaded to a server.</p>
+          </section>
+          <section class="panel result-panel"><div class="panel-heading"><div><h3>Screening result</h3><p>Analysis and guidance will be displayed here.</p></div></div><div id="diseaseResult" class="result-placeholder"><span class="large-result-icon">⌕</span><strong>Waiting for a crop image</strong><p>Choose a crop and add a photograph. AI model integration comes in a later development stage.</p></div></section>
+        </div>
+      </section>
+
+      <section class="page" id="page-pesticide"><div class="page-intro"><div class="eyebrow">RESPONSIBLE CROP PROTECTION</div><h1>Pesticide advisory</h1><p>Learn how to evaluate pesticide information safely and responsibly.</p></div><div class="info-grid"><article class="info-card"><span>01</span><h3>Identify the problem first</h3><p>Confirm the pest or disease with a qualified agricultural expert before considering chemical control.</p></article><article class="info-card"><span>02</span><h3>Check approved use</h3><p>Verify that the product is registered for the crop and target pest, and follow its current label.</p></article><article class="info-card"><span>03</span><h3>Protect people and nature</h3><p>Follow label precautions, protective equipment, re-entry interval and pre-harvest interval requirements.</p></article></div><div class="notice-strip warning"><span class="notice-symbol">!</span><div><strong>No guessed dosage or chemical mixtures</strong><p>This system will not invent application rates, tank mixes or pesticide instructions. Always consult the current approved product label and local agricultural authorities.</p></div></div></section>
+
+      <section class="page" id="page-organic"><div class="page-intro"><div class="eyebrow">SUSTAINABLE FARMING</div><h1>Organic alternatives</h1><p>Explore prevention-first and lower-impact approaches. Suitability depends on the crop, pest and local guidance.</p></div><div class="info-grid"><article class="info-card"><span>01</span><h3>Neem-based products</h3><p>Some registered neem-based products may help manage certain pests. Check crop-specific approval and label directions.</p></article><article class="info-card"><span>02</span><h3>Mechanical control</h3><p>Hand removal, pruning affected parts and physical barriers can help in suitable situations.</p></article><article class="info-card"><span>03</span><h3>Biological control</h3><p>Beneficial insects and approved biological agents can support integrated pest management.</p></article><article class="info-card"><span>04</span><h3>Soil health practices</h3><p>Composting, crop rotation, mulching and balanced soil fertility support resilient crops.</p></article></div></section>
+
+      <section class="page" id="page-ipm"><div class="page-intro"><div class="eyebrow">INTEGRATED PEST MANAGEMENT</div><h1>IPM guidance</h1><p>Use a combination of preventive, cultural, mechanical, biological and responsible chemical measures.</p></div><div class="steps-list"><article><b>1</b><div><h3>Prevent</h3><p>Use healthy planting material, crop rotation, field sanitation and suitable varieties.</p></div></article><article><b>2</b><div><h3>Monitor</h3><p>Inspect crops regularly and record pest levels and symptoms before taking action.</p></div></article><article><b>3</b><div><h3>Use non-chemical controls</h3><p>Consider cultural, mechanical and biological methods appropriate to the crop and pest.</p></div></article><article><b>4</b><div><h3>Use chemicals only when justified</h3><p>Seek local expert advice and follow registered product labels and safety requirements.</p></div></article></div></section>
+
+      <section class="page" id="page-weather"><div class="page-intro"><div class="eyebrow">LOCAL CONDITIONS</div><h1>Weather advisory</h1><p>Weather integration will provide current conditions and general crop-care precautions.</p></div><section class="panel weather-panel"><div class="weather-placeholder"><span>☼</span><h3>Connect live weather</h3><p>Weather information will be enabled after configuring a weather provider. We will not display invented live conditions.</p><div class="weather-form"><input id="weatherCity" class="search-input" placeholder="Enter city or district" value="Mysuru"><button class="button button-primary" id="weatherButton">Check weather</button></div><div id="weatherResult" class="weather-result"></div></div></section></section>
+
+      <section class="page" id="page-academy"><div class="page-intro"><div class="eyebrow">LEARN & GROW</div><h1>Organic farming academy</h1><p>Practical learning topics for building healthier and more sustainable farms.</p></div><div class="info-grid"><article class="info-card"><span>GUIDE 01</span><h3>Composting basics</h3><p>Learn how organic residues can be converted into useful compost with proper moisture and aeration.</p></article><article class="info-card"><span>GUIDE 02</span><h3>Crop rotation</h3><p>Understand how planned crop sequences can support soil health and help interrupt pest cycles.</p></article><article class="info-card"><span>GUIDE 03</span><h3>Mulching</h3><p>Explore how suitable mulch can conserve moisture and suppress weeds.</p></article><article class="info-card"><span>GUIDE 04</span><h3>Biological control</h3><p>Discover the role of beneficial organisms in integrated pest management.</p></article></div></section>
+
+      <section class="page" id="page-calendar"><div class="page-intro"><div class="eyebrow">FARM PLANNING</div><h1>Crop health calendar</h1><p>Maintain a simple record of important crop monitoring activities.</p></div><section class="panel form-panel compact-panel"><form id="calendarForm" class="form-grid"><label class="field"><span>Activity</span><input id="calendarActivity" placeholder="e.g. Inspect tomato leaves" required maxlength="80"></label><label class="field"><span>Date</span><input id="calendarDate" type="date" required></label><div class="field full"><button class="button button-primary" type="submit">Add calendar activity</button></div></form></section><div class="panel list-panel"><div class="panel-heading"><div><h3>Planned activities</h3><p>Saved on this device.</p></div></div><div id="calendarList" class="simple-list"></div></div></section>
+
+      <section class="page" id="page-tracker"><div class="page-intro"><div class="eyebrow">SUSTAINABILITY JOURNEY</div><h1>Organic transition tracker</h1><p>Track sustainable practices you have started on your farm.</p></div><div class="tracker-grid" id="trackerGrid"></div></section>
+
+      <section class="page" id="page-reports"><div class="page-intro"><div class="eyebrow">YOUR FARM RECORDS</div><h1>Reports & history</h1><p>Review records saved in this browser. Data is not synchronized to the cloud.</p></div><div class="panel list-panel"><div class="panel-heading"><div><h3>Recent activity</h3><p>Local activity history</p></div><button class="text-button" id="clearHistory">Clear history</button></div><div id="historyList" class="simple-list"></div></div></section>
+
+      <section class="page" id="page-admin"><div class="page-intro"><div class="eyebrow">LOCAL MANAGEMENT</div><h1>Admin centre</h1><p>Prototype overview of records stored in this browser.</p></div><div class="stats-grid admin-stats"><article class="stat-card"><div class="stat-label">SAVED CROPS</div><strong id="adminCrops">0</strong></article><article class="stat-card"><div class="stat-label">SOIL REPORTS</div><strong id="adminSoils">0</strong></article><article class="stat-card"><div class="stat-label">ACTIVITY RECORDS</div><strong id="adminActivities">0</strong></article></div><div class="notice-strip warning"><span class="notice-symbol">!</span><div><strong>Not a secure multi-user admin system</strong><p>GitHub Pages is static hosting. This admin view is local to this browser and does not manage other users or provide server-side access control.</p></div></div></section>
+
+      <footer class="main-footer"><span>© 2026 AGROSHIELD</span><span>Smart guidance for sustainable agriculture</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
